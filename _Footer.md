@@ -1,0 +1,2 @@
+All code, data, information, timelines, and other miscellany on this web location are Copyright (c) Michael Smithwick.
+All Rights Are Reserved. No warranty is given of the fitness of any part or piece of code in total or in part on this web location.
